@@ -100,6 +100,7 @@ window.COMPANIES = [
   { name: "Silicon Austria Labs (SAL)", city: "Linz", state: "Upper Austria", lat: 48.3347, lon: 14.3248, category: "research", web: "https://silicon-austria-labs.com" },
   { name: "Materials Center Leoben (MCL, materials research for microelectronics)", city: "Leoben", state: "Styria", lat: 47.3826, lon: 15.0909, category: "research", web: "https://www.mcl.at" },
   { name: "Joanneum Research – MATERIALS (sensors, photonics, printed & hybrid electronics)", city: "Weiz", state: "Styria", lat: 47.2153, lon: 15.6309, category: "research", web: "https://www.joanneum.at/materials/en/" },
+  { name: "AT-C³ – Austrian Chips Competence Center (chip design & prototyping support for SMEs/start-ups)", city: "Villach", state: "Carinthia", lat: 46.6097, lon: 13.8853, category: "research", web: "https://atc3.at", note: "EU Chips Act competence center; consortium of AIT, MCL, PCCL, SILICON ALPS, SAL and TU Graz" },
 
   // ===================== UNIVERSITIES / UAS =====================
   { name: "TU Wien – Institute of Microelectronics / ZMNS / ISAS", city: "Vienna", state: "Vienna", lat: 48.1961, lon: 16.3699, category: "university", web: "https://www.tuwien.at/etit" },
